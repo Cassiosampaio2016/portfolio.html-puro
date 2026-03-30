@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifolio</title>
+</head>
+<body>
+
+    <head>
+        <h1 id="inicio-da-pagina">Francisco de Cassio Sales Sampaio</h1>
+        <p>Desenvolvedor em formação</p>
+            <nav>
+                <ul>
+                    <li><a href="#sobre" style="text-decoration: none;">sobre</a></li>
+                    <li><a href="#habilidades" style="text-decoration: none;">habilidades</a></li>
+                    <li><a href="#projetos" style="text-decoration: none;">projetos</a></li>
+                    <li><a href="#contato" style="text-decoration: none;">contato</a></li>
+                </ul>
+            </nav>
+    </head>
+
+    <main>
+
+        <section id="sobre">
+            <h2>Sobre Mim</h2>
+            <img src="c:\Users\cassi\Downloads\WhatsApp Image 2026-01-14 at 13.39.18.jpeg" alt="Foto de perfil" width="150">
+            <p>Sou estudante de Análise e Desenvolvimento de Sistemas (ADS) no Instituto Federal do Piaui (IFPI).<br>
+                <P>Atualmente estou cursando o 3º semestre, tenho como interessado em <br>
+                    desenvolvimento backend, frontend e Tecnologias Web.</p></P>
+        </section>
+
+        <section id="habilidades">
+            <h2>Habilidades</h2>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>TECNOLOGIAS</th>
+                    <th>NIVEL</th>
+                    <th>TEMPO</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>TYPESCRIPT</td>
+                    <td>Avançado</td>
+                    <td>2025 até o presente momento</td>
+                </tr>
+
+                 <tr>
+                    <td>HTML</td>
+                    <td>Intermediário</td>
+                    <td>2025 até o prensente momento</td>
+                </tr>
+
+                  <tr>
+                    <td>JAVASCRIPT</td>
+                    <td>Intermediário</td>
+                    <td>2025 até o prensente momento</td>
+                </tr>
+
+                  <tr>
+                    <td>POSTGRESQL</td>
+                    <td>Intermediário</td>
+                    <td>2025 até o prensente momento</td>
+                </tr>
+
+                  <tr>
+                    <td>CSS</td>
+                    <td>Intermediário</td>
+                    <td>2025 até o prensente momento</td>
+                </tr>
+            </tbody>
+        </table>
+        </section>
+
+        <section id="projetos">
+            <h2>Projetos</h2>
+            <dl>
+                <dt>Biblioteca Digital</dt>
+                <dd>API para gerenciamento de serviços usando Node.js.</dd>
+            </dl>
+        </section>
+
+        <section id="contato">
+            <h2>contato</h2>
+            <form>
+                <fieldset>
+                    <legend>Dados Pessoais</legend>
+
+                    <label>Nome:</label>
+                    <input type="text" name="nome" required><br><br>
+
+                    <label>Email:</label>
+                    <input type="email" name="email" required><br><br>
+
+                    <label>Telefone:</label>
+                    <input type="tel" name="telefone" pattern="[0-9]{11}" placeholder="(XX) XXXXX-XXXX" required><br><br>
+                </fieldset>
+                <br>
+
+                <fieldset>
+                    <legend>Detalhedo contato</legend>
+                    <label>Assunto</label>
+                    <select required>
+                        <option value="">Selecione</option>
+                        <option>Orçamento</option>
+                        <option>Dúvidas</option>
+                        <option>Ajuda</option>
+                        <option>Elogio</option>
+                    </select>
+                    <br><br>
+
+                    <label>Como você ficou sabendo do meu trabalho?</label>
+                    <input type="radio" name="origem">Instagram
+                    <input type="radio" name="origem">Facebook
+                    <input type="radio" name="origem">TikTok
+                    <input type="radio" name="origem">Outro
+                    <br><br>
+
+                    <label>Urgência</label>
+                    <input type="range" min="0" max="10">
+                    <br><br>
+
+                    <label>Mensagem</label>
+                    <textarea rows="5" cols="30" required></textarea>
+                </fieldset>
+
+                <br>
+                <button type="submit">Enviar</button>
+
+            </form>
+        </section>
+
+        <main>
+            <footer>
+                <p>Desenvolvido por Francisco de Cassio Sales Sampaio</p>
+            </footer>
+
+            <a href="#inicio-da-pagina" style="text-decoration: none;">Voltar ao inicio</a>
+        </main>
+</body>
+</html>
