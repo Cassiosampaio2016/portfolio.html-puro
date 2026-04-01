@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing:border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #000000;
+            line-height: 1.6;
+        }
+
+        
+        #pag-inicial {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        #inicio-da-pagina {
+            margin-bottom: 10px;
+        }
+
+        nav ul {
+            list-style: none;
+            margin-top: 10px;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .secao {
+            background: white;
+            margin: 20px;
+            padding: 20px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+        }
+
+       
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        table, th, td {
+            border: 1px solid #333;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #333;
+            color: white;
+        }
+
+        form {
+            margin-top: 10px;
+        }
+
+        fieldset {
+            margin-bottom: 15px;
+            padding: 15px;
+            border: 2px solid #333;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 10px;
+        }
+
+        #BotãoEnviar {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+        }
+
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+
+        .voltar {
+            display: block;
+            text-align: center;
+            margin: 10px;
+            text-decoration: none;
+            color: #ffffff;
+            font-weight: bold;
+            background-color: #5c5c5c;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header id="pag-inicial">
+        <h1 id="inicio-da-pagina">Francisco de Cassio Sales Sampaio</h1>
+        <p>Desenvolvedor em formação</p>
+
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="sobre" class="secao">
+            <h2>Sobre Mim</h2>
+            <img src="c:\Users\cassi\Downloads\WhatsApp Image 2026-01-14 at 13.39.18.jpeg" alt="Foto de perfil" width="150" class="foto">
+            <p>Sou estudante de ADS no IFPI. Atualmente estou no 3º semestre e tenho interesse em backend, frontend e tecnologias web.</p>
+        </section>
+
+        <section id="habilidades" class="secao">
+            <h2>Habilidades</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>TECNOLOGIAS</th>
+                        <th>NÍVEL</th>
+                        <th>TEMPO</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>TypeScript</td>
+                        <td>Avançado</td>
+                        <td>2025 - atual</td>
+                    </tr>
+
+                    <tr>
+                        <td>HTML</td>
+                        <td>Intermediário</td>
+                        <td>2025 - atual</td>
+                    </tr>
+
+                    <tr>
+                        <td>JavaScript</td>
+                        <td>Intermediário</td>
+                        <td>2025 - atual</td>
+                    </tr>
+
+                    <tr>
+                        <td>PostgreSQL</td>
+                        <td>Intermediário</td>
+                        <td>2025 - atual</td>
+                    </tr>
+
+                    <tr>
+                        <td>CSS</td>
+                        <td>Intermediário</td>
+                        <td>2025 - atual</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="projetos" class="secao">
+            <h2>Projetos</h2>
+            <p><strong>Biblioteca Digital:</strong> API feita com Node.js.</p>
+        </section>
+
+        <section id="contato" class="secao">
+            <h2>Contato</h2>
+
+            <form>
+                <fieldset>
+                    <legend>Dados Pessoais</legend>
+
+                    <label>Nome:</label>
+                    <input type="text" required>
+
+                    <label>Email:</label>
+                    <input type="email" required>
+
+                    <label>Telefone:</label>
+                    <input type="tel" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Detalhes</legend>
+
+                    <label>Assunto:</label>
+                    <select required>
+                        <option value="">Selecione</option>
+                        <option>Orçamento</option>
+                        <option>Dúvidas</option>
+                        <option>Ajuda</option>
+                        <option>Elogio</option>
+                    </select>
+
+                    <label>Mensagem:</label>
+                    <textarea rows="5"></textarea>
+                </fieldset>
+
+                <button id="BotãoEnviar" type="submit">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Desenvolvido por Francisco de Cassio Sales Sampaio</p>
+    </footer>
+
+    <a href="#inicio-da-pagina" class="voltar">Voltar ao início</a>
+
+</body>
+</html>
